@@ -21,8 +21,8 @@ cron: "0 1 * * *"
 # game_type: 0表示都签(默认)，1表示只签明日方舟，2表示只签终末地
 
 users:
-  - nickname: "我的大号"
-    token: "这里填入教程中获取的Token"
+  - nickname: "长歌悠悠水悠然"
+    token: "ogQpD+MhUeFnHTvnMb0CBanO"
     game_type: 0
 
 #  - nickname: "我的小号"
@@ -101,7 +101,7 @@ notify:
   serverchan3:
     # 单个 SendKey（格式为 sctp{uid}t...，与 Turbo 版 SCT key 不通用）
     # 可在 https://sc3.ft07.com/sendkey 获取
-    send_key: ""
+    send_key: "https://29095.push.ft07.com/send/sctp29095tuywbgkewq8kcz4wamzbvb5.send"
     # 多用户推送：使用 send_keys 列表代替 send_key（两者填一个即可）
     # send_keys:
     #   - "sctp123tXXXXXXXXXXXXXXXX"
