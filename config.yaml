@@ -22,7 +22,7 @@ cron: "0 1 * * *"
 
 users:
   - nickname: "长歌悠悠水悠然"
-    token: "ogQpD+MhUeFnHTvnMb0CBanO"
+    token: "udg3GarY6oeggMa/uxD5GjwS"
     game_type: 0
 
 #  - nickname: "我的小号"
